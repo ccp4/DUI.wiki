@@ -12,6 +12,12 @@ from the update manager GUI upgrade to version: 7.0.064.
 
 Now you should clone the source code of CCP4/DUI from this repo:
 
+`cd ~`
+
+`mkdir dui_local`
+
+`cd dui_local`
+
 `git clone https://github.com/ccp4/DUI.git`
 
 The simplest and least error prone way to use CCP4 packages and dispatchers is by making a symbolic link inside the CCP4 installation to your clone of DUI. This link should be in the same position where CCP4 already has DUI's code. So now you should `cd` to the code of DUI inside your CCP4 installation:
@@ -24,7 +30,7 @@ Make a back up of DUI's stable version:
 
 Then make a symbolic link to the your cloned version of DUI's repo:
 
-`ln -s path/to/my/clone/of/DUI/mini_idials_w_GUI/ mini_idials_w_GUI`
+`ln -s ~/dui_local/DUI/mini_idials_w_GUI/ mini_idials_w_GUI`
 
 Now DUI can be launched by typing `dui` from terminal ... as long as you are in CCP4 environment.
 
