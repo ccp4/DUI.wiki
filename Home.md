@@ -2,7 +2,7 @@
 
 The aim of this wiki is to explain how to install de development version of DUI (before it gets distributed with CCP4) in your development computer. This is useful only for very advanced users and the Dials team. If you are a common user just keep updated your installation of CCP4 as usual, a stable version of DUI should be included and reachable via CCP4I2.
 
-Now, lets start hacking, first we need a version of Dials more bleeding edge, newer than the one distributed with CCP4 for general users. We still need the rest of CCP4 with `PyQt4` ,  `psutil` and DUI dispatchers, so at the moment is way to hard if possible to hack your development version of Dials and be able to use it from DUI.
+Now, lets start hacking, first we need a version of Dials more bleeding edge, newer than the one distributed with CCP4 for general users. We still need the rest of CCP4 with `PyQt4` ,  `psutil` and DUI dispatchers, so at the moment is way to hard, if possible, to hack your development version of Dials and be able to use it from DUI.
 
 So the first thing to do is install CCP4 and the update it with the command:
 
