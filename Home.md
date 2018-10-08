@@ -12,14 +12,12 @@ The aim of this wiki is to explain how to install de development version of DUI 
 
 `cd /path/to/my/CCP4/install/ ... /ccp4-7.0/lib/py2/site-packages`
 
-Now DUI can be launched by typing `dui` from terminal ... as long as you are in CCP4 environment.
-
 
 Then make a symbolic link to the relevant bit of the cloned repo:
 
 `ln -s path/to/my/clone/of/DUI's/code/ ... /mini_idials_w_GUI/ mini_idials_w_GUI`
 
-
+Now DUI can be launched by typing `dui` from terminal ... as long as you are in CCP4 environment.
 
 
 
