@@ -6,7 +6,7 @@ Now, lets start hacking, first we need CCP4 with an up to date version of Dials,
 
 So the first thing to do is install CCP4 and then update it with the command:
 
-`$CCP4/bin/ccp4um
+`$CCP4/bin/ccp4um`
 
 from the update manager GUI upgrade to version: 7.0.067 or newer.
 
