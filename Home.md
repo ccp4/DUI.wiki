@@ -30,7 +30,7 @@ Make a back up of DUI's stable version:
 
 Then make a symbolic link to the your cloned version of DUI's repo:
 
-`ln -s ~/dui_local/DUI/mini_idials_w_GUI/ mini_idials_w_GUI`
+`ln -s ~/dui_local/DUI/src/dui/ mini_idials_w_GUI`
 
 Now DUI can be launched by typing `dui` from terminal ... as long as you are in CCP4 environment.
 
