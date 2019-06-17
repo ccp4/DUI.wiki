@@ -8,7 +8,7 @@ So the first thing to do is install CCP4 and then update it with the command:
 
 `$CCP4/bin/ccp4um`
 
-from the update manager GUI upgrade to version: 7.0.067 or newer.
+from the update manager GUI upgrade to version: 7.0.075 or newer.
 
 Now you should clone the source code of CCP4/DUI from our github repository:
 
