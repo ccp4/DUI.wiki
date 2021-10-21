@@ -24,6 +24,10 @@ The simplest and least error prone way to use CCP4 packages and dispatchers is b
 
 `cd $CCP4/lib/py2/site-packages`
 
+ or for Python3:
+
+`cd $CCP4/lib/python3.7/site-packages`
+
 Make a back up of DUI's stable version:
 
 `mv dui dui_bkp`
